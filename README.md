@@ -1,6 +1,6 @@
 # Steam Auto-Update
 
-A small self-contained utility (single `.bat` file) that makes **Steam automatically download updates for newly installed games**, right after you install them.
+A small self-contained utility (single `.bat` file) that makes **Steam automatically download updates for the games in your library**, without waiting for the planned time. That is useful when you use a second PC to share local files to download games or provide quicker updates within the LAN.
 
 ## What it does
 
